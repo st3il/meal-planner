@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-11-24",
+  "aktualisiert": "2026-12-01",
   "werte": {
     "aufwand": [
       "schnell",
@@ -81,7 +81,7 @@
         "Naanbrot"
       ],
       "notiz": null,
-      "zuletztGegessen": "2026-10-29"
+      "zuletztGegessen": "2026-12-02"
     },
     {
       "id": "tortelliniauflauf",
@@ -211,7 +211,7 @@
         "Reibekäse"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-06"
     },
     {
       "id": "quiche",
@@ -325,7 +325,7 @@
         "Kräuterquark"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-04"
     },
     {
       "id": "vegetarisches-huehnerfrikassee",
@@ -807,7 +807,7 @@
         "Joghurt"
       ],
       "notiz": null,
-      "zuletztGegessen": "2026-11-09"
+      "zuletztGegessen": "2026-12-08"
     },
     {
       "id": "crispy-gnocchi-salat",
@@ -835,7 +835,7 @@
         "Lauch"
       ],
       "notiz": "Rezept: einfachbacken.de – klassisch mit Speck, hier vegetarisch",
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-05"
     }
   ]
 }

@@ -1,0 +1,241 @@
+{
+  "kw": 49,
+  "jahr": 2026,
+  "von": "2026-12-02",
+  "bis": "2026-12-08",
+  "erstellt": "2026-12-01",
+  "tage": [
+    {
+      "datum": "2026-12-02",
+      "tag": "Mi",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "linsendal-mit-naanbrot",
+      "gericht": "Linsendal mit Naanbrot",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Do; Mittwoch frei, kein Fleisch (Reste für Do); abends Raclette mit Emily und Familie"
+    },
+    {
+      "datum": "2026-12-03",
+      "tag": "Do",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "linsendal-mit-naanbrot",
+      "gericht": "Reste Linsendal mit Naanbrot",
+      "reste": true,
+      "hinweis": "Aufwärmen"
+    },
+    {
+      "datum": "2026-12-04",
+      "tag": "Fr",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "ofengemuese",
+      "gericht": "Ofengemüse",
+      "reste": false,
+      "hinweis": "Sascha hat laut Kalender Urlaub, beide wie gewohnt zu Hause; Neu (noch nie gegessen); Adventscafé Häslenweg um 15 Uhr"
+    },
+    {
+      "datum": "2026-12-05",
+      "tag": "Sa",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "dinnete-schwaebische-pizza",
+      "gericht": "Dinnete (Schwäbische Pizza)",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen); Mtv Nikolausfeier ab 14 Uhr – rechtzeitig essen"
+    },
+    {
+      "datum": "2026-12-06",
+      "tag": "So",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "spinat-lachs-lasagne",
+      "gericht": "Spinat-Lachs-Lasagne",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Mo; Neu (noch nie gegessen); Kinderdisco ab 14 Uhr – Lasagne am besten vormittags oder am Vortag vorbereiten"
+    },
+    {
+      "datum": "2026-12-07",
+      "tag": "Mo",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "spinat-lachs-lasagne",
+      "gericht": "Reste Spinat-Lachs-Lasagne",
+      "reste": true,
+      "hinweis": "Aufwärmen; Sascha abends Weihnachtsmarkt mit Kollegen"
+    },
+    {
+      "datum": "2026-12-08",
+      "tag": "Di",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "wraps-mit-falafel",
+      "gericht": "Wraps mit Falafel",
+      "reste": false,
+      "hinweis": "Schnelles Gericht für eine Person"
+    }
+  ],
+  "einkaufsliste": [
+    {
+      "artikel": "Zwiebeln",
+      "menge": "6 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Knoblauch",
+      "menge": "1 Knolle",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Ingwer",
+      "menge": "1 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Kartoffeln",
+      "menge": "800 g",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Paprika",
+      "menge": "2 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Zucchini",
+      "menge": "1 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Karotten",
+      "menge": "3 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Lauch",
+      "menge": "2 Stangen",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Salat",
+      "menge": "1 Kopf",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Tomaten",
+      "menge": "2 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Gurke",
+      "menge": "1 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Feta",
+      "menge": "200 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Kräuterquark",
+      "menge": "250 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Schmand",
+      "menge": "400 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Sahne",
+      "menge": "200 ml",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Reibekäse",
+      "menge": "200 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Hefe",
+      "menge": "1 Würfel",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Falafel",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Hummus",
+      "menge": "1 Becher",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Joghurt",
+      "menge": "150 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Wraps",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Naanbrot",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Lachs",
+      "menge": "400 g",
+      "bereich": "Fleisch & Fisch"
+    },
+    {
+      "artikel": "rote Linsen",
+      "menge": "200 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Kokosmilch",
+      "menge": "1 Dose",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "gehackte Tomaten",
+      "menge": "1 Dose",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Currypaste",
+      "menge": "1 Glas",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Mehl",
+      "menge": "500 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Lasagneplatten",
+      "menge": "250 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Blattspinat (TK)",
+      "menge": "450 g",
+      "bereich": "TK"
+    }
+  ]
+}
