@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-01",
+  "aktualisiert": "2026-12-08",
   "werte": {
     "aufwand": [
       "schnell",
@@ -112,7 +112,7 @@
         "Knoblauch"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-12"
     },
     {
       "id": "maultaschen",
@@ -126,7 +126,7 @@
         "Eier"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-15"
     },
     {
       "id": "gnocchi-mit-lachs-und-spinat",
@@ -227,7 +227,7 @@
         "Käse"
       ],
       "notiz": null,
-      "zuletztGegessen": "2026-11-21"
+      "zuletztGegessen": "2026-12-13"
     },
     {
       "id": "daetscher",
@@ -342,7 +342,7 @@
         "Reis"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-09"
     },
     {
       "id": "schupfnudeln-mit-kraut",
@@ -789,7 +789,7 @@
         "Knoblauch"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-11"
     },
     {
       "id": "wraps-mit-falafel",

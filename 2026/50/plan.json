@@ -1,0 +1,191 @@
+{
+  "kw": 50,
+  "jahr": 2026,
+  "von": "2026-12-09",
+  "bis": "2026-12-15",
+  "erstellt": "2026-12-08",
+  "tage": [
+    {
+      "datum": "2026-12-09",
+      "tag": "Mi",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "vegetarisches-huehnerfrikassee",
+      "gericht": "Vegetarisches Hühnerfrikassee",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Do; Neu (noch nie gegessen); vormittags Geburtstagsfrühstück Café Soufflé (bis 11:15) – ggf. später essen"
+    },
+    {
+      "datum": "2026-12-10",
+      "tag": "Do",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "vegetarisches-huehnerfrikassee",
+      "gericht": "Reste Vegetarisches Hühnerfrikassee",
+      "reste": true,
+      "hinweis": "Aufwärmen"
+    },
+    {
+      "datum": "2026-12-11",
+      "tag": "Fr",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "smashed-potatoes-mit-joghurt-kraeuter-dip",
+      "gericht": "Smashed Potatoes mit Joghurt-Kräuter-Dip",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen)"
+    },
+    {
+      "datum": "2026-12-12",
+      "tag": "Sa",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "zitronenspaghetti",
+      "gericht": "Zitronenspaghetti",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen); schnell, weil laut Kalender ab 14 Uhr „Thea Geburtstagsfeier?“"
+    },
+    {
+      "datum": "2026-12-13",
+      "tag": "So",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "quiche",
+      "gericht": "Quiche",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Mo; Weihnachtsmarkt Neckarweihingen (Anke Schicht 15–17 Uhr) – am besten vormittags vorbereiten"
+    },
+    {
+      "datum": "2026-12-14",
+      "tag": "Mo",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "quiche",
+      "gericht": "Reste Quiche",
+      "reste": true,
+      "hinweis": "Aufwärmen"
+    },
+    {
+      "datum": "2026-12-15",
+      "tag": "Di",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "maultaschen",
+      "gericht": "Maultaschen",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen); schnelles Gericht für eine Person"
+    }
+  ],
+  "einkaufsliste": [
+    {
+      "artikel": "Champignons",
+      "menge": "250 g",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "kleine Kartoffeln",
+      "menge": "600 g",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Kräuter",
+      "menge": "1 Bund",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Knoblauch",
+      "menge": "1 Knolle",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Zitronen",
+      "menge": "2 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Lauch",
+      "menge": "3 Stangen",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Zwiebeln",
+      "menge": "1 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "veganes Hähnchen",
+      "menge": "300 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Sahne",
+      "menge": "400 ml",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Joghurt",
+      "menge": "250 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Parmesan",
+      "menge": "1 Stück",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Butter",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Mürbeteig",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Eier",
+      "menge": "6 Stück",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Reibekäse",
+      "menge": "150 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Maultaschen (vegetarisch)",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Reis",
+      "menge": "150 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Spargel (Glas)",
+      "menge": "1 Glas",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Spaghetti",
+      "menge": "250 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Erbsen & Möhren (TK)",
+      "menge": "300 g",
+      "bereich": "TK"
+    }
+  ]
+}
