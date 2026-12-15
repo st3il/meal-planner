@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-08",
+  "aktualisiert": "2026-12-15",
   "werte": {
     "aufwand": [
       "schnell",
@@ -96,7 +96,7 @@
         "Reibekäse"
       ],
       "notiz": null,
-      "zuletztGegessen": "2026-11-11"
+      "zuletztGegessen": "2026-12-20"
     },
     {
       "id": "zitronenspaghetti",
@@ -142,7 +142,7 @@
         "Knoblauch"
       ],
       "notiz": null,
-      "zuletztGegessen": "2026-11-20"
+      "zuletztGegessen": "2026-12-22"
     },
     {
       "id": "risotto",
@@ -290,7 +290,7 @@
         "Garam Masala"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-16"
     },
     {
       "id": "indisch-mit-karotten-paprika-und-cashewnuessen",
@@ -402,7 +402,7 @@
         "Zwiebeln"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-18"
     },
     {
       "id": "reis-mit-granatapfel-walnuessen-minze-und-oliven",
@@ -466,7 +466,7 @@
         "Vanillesoße"
       ],
       "notiz": null,
-      "zuletztGegessen": null
+      "zuletztGegessen": "2026-12-19"
     },
     {
       "id": "gebratener-reis",

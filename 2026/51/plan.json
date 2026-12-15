@@ -1,0 +1,191 @@
+{
+  "kw": 51,
+  "jahr": 2026,
+  "von": "2026-12-16",
+  "bis": "2026-12-22",
+  "erstellt": "2026-12-15",
+  "tage": [
+    {
+      "datum": "2026-12-16",
+      "tag": "Mi",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "indisch-mit-erbsen-und-pilzen",
+      "gericht": "Indisch mit Erbsen und Pilzen",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Do; Neu (noch nie gegessen); ab 14 Uhr „Kindergeburtstag Thea“"
+    },
+    {
+      "datum": "2026-12-17",
+      "tag": "Do",
+      "wer": [
+        "Sascha"
+      ],
+      "rezeptId": "indisch-mit-erbsen-und-pilzen",
+      "gericht": "Reste Indisch mit Erbsen und Pilzen",
+      "reste": true,
+      "hinweis": "Aufwärmen"
+    },
+    {
+      "datum": "2026-12-18",
+      "tag": "Fr",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "kaesespaetzle",
+      "gericht": "Käsespätzle",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen)"
+    },
+    {
+      "datum": "2026-12-19",
+      "tag": "Sa",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "dampfnudeln",
+      "gericht": "Dampfnudeln",
+      "reste": false,
+      "hinweis": "Neu (noch nie gegessen); Teig früh ansetzen – ab 14 Uhr „Geburtstag Boris“"
+    },
+    {
+      "datum": "2026-12-20",
+      "tag": "So",
+      "wer": [
+        "Sascha",
+        "Anke"
+      ],
+      "rezeptId": "tortelliniauflauf",
+      "gericht": "Tortelliniauflauf",
+      "reste": false,
+      "hinweis": "Doppelte Menge – Rest für Mo; Kalender: „Tante Onkel Tag“ (ganztägig) – falls ihr auswärts esst, verschieben"
+    },
+    {
+      "datum": "2026-12-21",
+      "tag": "Mo",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "tortelliniauflauf",
+      "gericht": "Reste Tortelliniauflauf",
+      "reste": true,
+      "hinweis": "Aufwärmen"
+    },
+    {
+      "datum": "2026-12-22",
+      "tag": "Di",
+      "wer": [
+        "Anke"
+      ],
+      "rezeptId": "gnocchi-mit-lachs-und-spinat",
+      "gericht": "Gnocchi mit Lachs und Spinat",
+      "reste": false,
+      "hinweis": "Schnelles Gericht für eine Person"
+    }
+  ],
+  "einkaufsliste": [
+    {
+      "artikel": "Champignons",
+      "menge": "250 g",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Zwiebeln",
+      "menge": "3 Stück",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Knoblauch",
+      "menge": "1 Knolle",
+      "bereich": "Obst & Gemüse"
+    },
+    {
+      "artikel": "Bergkäse",
+      "menge": "200 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Spätzle",
+      "menge": "500 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Milch",
+      "menge": "500 ml",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Butter",
+      "menge": "1 Packung",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Hefe",
+      "menge": "1 Würfel",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Tortellini (Käse oder Spinat)",
+      "menge": "800 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Sahne",
+      "menge": "300 ml",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Reibekäse",
+      "menge": "200 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Gnocchi",
+      "menge": "250 g",
+      "bereich": "Kühlregal"
+    },
+    {
+      "artikel": "Lachs",
+      "menge": "150 g",
+      "bereich": "Fleisch & Fisch"
+    },
+    {
+      "artikel": "Reis",
+      "menge": "150 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Kokosmilch",
+      "menge": "1 Dose",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Mehl",
+      "menge": "500 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Vanillesoße",
+      "menge": "1 Packung",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "passierte Tomaten",
+      "menge": "500 g",
+      "bereich": "Trockenwaren & Konserven"
+    },
+    {
+      "artikel": "Erbsen (TK)",
+      "menge": "200 g",
+      "bereich": "TK"
+    },
+    {
+      "artikel": "Blattspinat (TK)",
+      "menge": "200 g",
+      "bereich": "TK"
+    }
+  ]
+}
